@@ -1,10 +1,12 @@
-Java Minecraft formatting code equivalencies for [legacy](https://minecraft.fandom.com/wiki/Formatting_codes) and [MiniMessage](https://docs.advntr.dev/minimessage/format.html) formats. Both legacy and MiniMessage formatting is supported by plugins that incorporate SlimeDogCore.
+Java Minecraft formatting code equivalencies for [legacy](https://minecraft.fandom.com/wiki/Formatting_codes) and [MiniMessage](https://docs.advntr.dev/minimessage/format.html) formats. Both legacy codes and MiniMessage tags are supported by plugins that incorporate SlimeDogCore. Other plugins may recognize one or both.
 
-Note that **§** is the defined legacy marker, but **&** may be substituted in most contexts, and is the more common usage. It is shown in the following table. Some plugins do not recognize one or the other.
+⚠️ Use one formatting scheme only; do not mix-and-match.
+
+🚩 **§** is the defined legacy marker, but **&** may be substituted in most contexts, and is the more common usage. It is shown in the following table. Some plugins recognize both; some do not.
 
 ### Color codes
 <table>
-  <tr> <th>legacy<br>code</th> <th>MiniMessage<br>code</th> <th>MiniMessage<br>hex</th> <th>observed*<br>hex</th> </tr>
+  <tr> <th>legacy<br>code</th> <th>MiniMessage<br>tag </th> <th>MiniMessage<br>hex</th> <th>observed*<br>hex</th> </tr>
   <tr> <td>&0 </td> <td align="left">&lt;black>       </td> <td>&lt;#000000></td>       <td>#000000</td>          </tr>
   <tr> <td>&1 </td> <td align="left">&lt;dark_blue>   </td> <td>&lt;#0000AA></td>       <td>#000697</td>          </tr>
   <tr> <td>&2 </td> <td align="left">&lt;dark_green>  </td> <td>&lt;#00AA00></td>       <td>#009600</td>          </tr>
@@ -22,11 +24,12 @@ Note that **§** is the defined legacy marker, but **&** may be substituted in m
   <tr> <td>&e </td> <td align="left">&lt;yellow>      </td> <td>&lt;#FFFF55></td>       <td>#FEF93D</td>          </tr>
   <tr> <td>&f </td> <td align="left">&lt;white>       </td> <td>&lt;#FFFFFF></td>       <td>#FAFAFA</td>          </tr>
 </table>
-* "observed hex" equivalencies were produced on a Mac Minecraft client at light level 15.
+
+&midast; "observed hex" equivalencies were produced on a Mac Minecraft client at light level 15, with _Options: Video Settings: Brightness: Bright_
 
 ### Format codes
 <table>
-  <tr> <th>legacy<br>code</th> <th>MiniMessage<br>code </th> <th>MiniMessage<br>alias</th> </tr>
+  <tr> <th>legacy<br>code</th> <th>MiniMessage<br>tag  </th> <th>MiniMessage<br>alias</th> </tr>
   <tr> <td>&l </td> <td align="left">&lt;bold>         </td> <td>&lt;b>              </td> </tr>
   <tr> <td>&m </td> <td align="left">&lt;strikethrough></td> <td>&lt;st>             </td> </tr>
   <tr> <td>&n </td> <td align="left">&lt;underlined>   </td> <td>&lt;u>              </td> </tr>
@@ -34,5 +37,9 @@ Note that **§** is the defined legacy marker, but **&** may be substituted in m
   <tr> <td>&r </td> <td align="left">&lt;reset>        </td> <td>                    </td> </tr>
 </table>
 
-<br>In [strict](https://docs.advntr.dev/minimessage/format.html#strict-mode) mode, MiniMessage and hex codes must be closed, in order. For example
+<br>By default, MiniMessage is extremely lenient, and any invalid tags will simply be ignored. Any tags left unclosed at the end of an input string will be automatically closed.
+
+In [strict](https://docs.advntr.dev/minimessage/format.html#strict-mode) mode, MiniMessage tags must be closed, in reverse order of opening. For example
 >&lt;bold>&lt;red>some text&lt;/red>&lt;/bold>
+
+SlimeDogCore used the default (lenient) mode.
