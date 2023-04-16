@@ -1,4 +1,4 @@
-Java Minecraft formatting code equivalencies for [legacy](https://minecraft.fandom.com/wiki/Formatting_codes) and [MiniMessage](https://docs.advntr.dev/minimessage/format.html) formats.
+Java Minecraft formatting code equivalencies for [legacy](https://minecraft.fandom.com/wiki/Formatting_codes) and [MiniMessage](https://docs.advntr.dev/minimessage/format.html) formats. Both legacy and MiniMessage formatting is supported by plugins that incorporate SlimeDogCore.
 
 Note that **§** is the defined legacy marker, but **&** may be substituted in most contexts, and is the more common usage. It is shown in the following table. Some plugins do not recognize one or the other.
 
