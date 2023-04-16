@@ -1,4 +1,4 @@
-# SlimeDogCore
+## SlimeDogCore
 Core functionality for high-quality Minecraft resources produced by [SlimeDog](https://github.com/SlimeDog) and engineered by (mostly) [mart-r](https://github.com/mart-r).
 
 ⚠️ SlimeDogCore is a work-in-progress.
