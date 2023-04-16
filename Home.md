@@ -19,7 +19,7 @@ with the understanding that changes may be made in future, as we incorporate mor
 
 Let us know if you would like your project included in this list.
 
-## How to incorporate SlimeDogCore in your plugin
+## How to incorporate SlimeDogCore into your plugin
 Add to `pom.xml` sections
 ```
     <repositories>
