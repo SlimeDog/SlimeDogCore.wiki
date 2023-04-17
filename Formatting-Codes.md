@@ -16,11 +16,11 @@ Java Minecraft formatting code equivalencies for [legacy](https://minecraft.fand
   <tr> <td>&6 </td> <td align="left">&lt;gold>        </td> <td>&lt;#FFAA00></td> <td>#FBA700</td> <td>pending</td> <td>pending</td> </tr>
   <tr> <td>&7 </td> <td align="left">&lt;gray>        </td> <td>&lt;#AAAAAA></td> <td>#A7A7A7</td> <td>pending</td> <td>pending</td> </tr>
   <tr> <td>&8 </td> <td align="left">&lt;dark_gray>   </td> <td>&lt;#555555></td> <td>#545454</td> <td>pending</td> <td>pending</td> </tr>
-  <tr> <td>&9 </td> <td align="left">&lt;blue>        </td> <td>&lt;#5555FF></td> <td>#0000A7</td> <td>pending</td> <td>pending</td> </tr>
-  <tr> <td>&a </td> <td align="left">&lt;green>       </td> <td>&lt;#55FF55></td> <td>#00A700</td> <td>pending</td> <td>pending</td> </tr>
-  <tr> <td>&b </td> <td align="left">&lt;aqua>        </td> <td>&lt;#55FFFF></td> <td>#00A7A7</td> <td>pending</td> <td>pending</td> </tr>
-  <tr> <td>&c </td> <td align="left">&lt;red>         </td> <td>&lt;#FF5555></td> <td>#A70000</td> <td>pending</td> <td>pending</td> </tr>
-  <tr> <td>&d </td> <td align="left">&lt;purple>      </td> <td>&lt;#FF55FF></td> <td>#A700A7</td> <td>pending</td> <td>pending</td> </tr>
+  <tr> <td>&9 </td> <td align="left">&lt;blue>        </td> <td>&lt;#5555FF></td> <td>#5454FB</td> <td>pending</td> <td>pending</td> </tr>
+  <tr> <td>&a </td> <td align="left">&lt;green>       </td> <td>&lt;#55FF55></td> <td>#54FB54</td> <td>pending</td> <td>pending</td> </tr>
+  <tr> <td>&b </td> <td align="left">&lt;aqua>        </td> <td>&lt;#55FFFF></td> <td>#54FBFB</td> <td>pending</td> <td>pending</td> </tr>
+  <tr> <td>&c </td> <td align="left">&lt;red>         </td> <td>&lt;#FF5555></td> <td>#FB5454</td> <td>pending</td> <td>pending</td> </tr>
+  <tr> <td>&d </td> <td align="left">&lt;purple>      </td> <td>&lt;#FF55FF></td> <td>#FB54FB</td> <td>pending</td> <td>pending</td> </tr>
   <tr> <td>&e </td> <td align="left">&lt;yellow>      </td> <td>&lt;#FFFF55></td> <td>#FBFB54</td> <td>pending</td> <td>pending</td> </tr>
   <tr> <td>&f </td> <td align="left">&lt;white>       </td> <td>&lt;#FFFFFF></td> <td>#FBFBFB</td> <td>pending</td> <td>pending</td> </tr>
 </table>
