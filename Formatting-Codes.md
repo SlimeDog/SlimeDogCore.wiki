@@ -1,8 +1,8 @@
-Java Minecraft formatting code equivalencies for [legacy](https://minecraft.fandom.com/wiki/Formatting_codes) and [MiniMessage](https://docs.advntr.dev/minimessage/format.html) formats. Both legacy codes and MiniMessage tags are supported by plugins that incorporate SlimeDogCore. Other plugins may recognize one or both.
+Java Minecraft formatting code equivalencies for [legacy](https://minecraft.fandom.com/wiki/Formatting_codes) and [MiniMessage](https://docs.advntr.dev/minimessage/format.html) formats. Both legacy codes and MiniMessage tags are supported by plugins that incorporate SlimeDogCore. Other plugins may recognize only one of them.
 
 ⚠️ Use one formatting scheme only; do not mix-and-match.
 
-🚩 **§** is the defined legacy marker, but **&** may be substituted in most contexts, and is the more common usage. It is shown in the following table. Some plugins recognize both; some do not.
+🚩 **§** is the defined legacy marker, but **&** may be substituted in most contexts, and is the more common usage. It is shown in the following table. Some plugins recognize both markers; some recognize only one of them.
 
 ### Color codes
 <table>
