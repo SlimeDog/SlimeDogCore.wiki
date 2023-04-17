@@ -44,7 +44,7 @@ SlimeDogCore uses the default (lenient) mode.
 
 
 ***
-<sup>&midast;</sup> Depending on terminal settings, color correction may alter colors. The <u>observed colors</u> shown above were measured as follows:
+<sup>&midast;</sup> Depending on terminal settings, color correction may alter the actual colors presented. The <u>observed colors</u> shown above were measured as follows:
 - Display settings
   - Dell 3007WFP
   - Color temperature centered
