@@ -6,7 +6,7 @@ Java Minecraft formatting code equivalencies for [legacy](https://minecraft.fand
 
 ### Color codes
 <table>
-  <tr> <th>legacy<br>code</th> <th>MiniMessage<br>tag </th> <th>MiniMessage<br>hex</th> <th>observed*<br>hex</th> </tr>
+  <tr> <th>legacy<br>code</th> <th>MiniMessage<br>tag </th> <th>MiniMessage<br>hex</th> <th>legacy<br>observed*</th> </tr>
   <tr> <td>&0 </td> <td align="left">&lt;black>       </td> <td>&lt;#000000></td>       <td>#000000</td>          </tr>
   <tr> <td>&1 </td> <td align="left">&lt;dark_blue>   </td> <td>&lt;#0000AA></td>       <td>#0000A7</td>          </tr>
   <tr> <td>&2 </td> <td align="left">&lt;dark_green>  </td> <td>&lt;#00AA00></td>       <td>#00A700</td>          </tr>
@@ -44,7 +44,7 @@ SlimeDogCore uses the default (lenient) mode.
 
 
 ***
-&midast; "observed hex" equivalencies were measured as follows
+&midast; "legacy observed" values were measured as follows
 - Display settings
   - Dell 3007WFP
   - Color temperature centered
