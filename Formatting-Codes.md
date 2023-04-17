@@ -25,7 +25,7 @@ Java Minecraft formatting code equivalencies for [legacy](https://minecraft.fand
   <tr> <td>&f </td> <td align="left">&lt;white>       </td> <td>&lt;#FFFFFF></td>       <td>#FAFAFA</td>          </tr>
 </table>
 
-&midast; "observed hex" equivalencies were produced on a Mac Minecraft client at light level 15, with _Options: Video Settings: Brightness: Bright_
+&midast; "observed hex" equivalencies were produced on a Mac Minecraft client at noon, with light level 15 and with _Options: Video Settings: Brightness: Bright_
 
 ### Format codes
 <table>
