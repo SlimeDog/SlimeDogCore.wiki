@@ -46,7 +46,7 @@ So the following is also needed under build -> plugins
     <plugin>
       <groupId>org.apache.maven.plugins</groupId>
       <artifactId>maven-shade-plugin</artifactId>
-      <version>3.3.1</version>
+      <version>3.4.1</version>
       <configuration>
         <relocations>
             <relocation>
