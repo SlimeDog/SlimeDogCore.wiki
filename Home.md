@@ -2,6 +2,7 @@
 Core functionality for high-quality Minecraft resources produced by [SlimeDog](https://github.com/SlimeDog) and engineered by (mostly) [mart-r](https://github.com/mart-r).
 
 [MiniMessage](https://docs.advntr.dev/minimessage/format.html) support for Paper and Spigot was added in 1.0.5.
+See [Formatting Codes](https://github.com/SlimeDog/SlimeDogCore/wiki/Formatting-Codes) for more information.
 
 ⚠️ SlimeDogCore is a work-in-progress.
 You are welcome to use it under the terms of the GPL3 license,
