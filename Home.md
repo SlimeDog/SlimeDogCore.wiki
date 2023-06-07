@@ -12,6 +12,18 @@ with the understanding that changes may be made in future, as we incorporate mor
 
 ♥️ Please give credit where due.
 
+## Functionality
+- configuration management
+- localization (message) management
+  - legacy formatting
+  - MiniMessage formatting
+- command management
+  - options
+  - tab-completion
+- plugin reload
+- task scheduler
+- logging
+
 ## Resources known to incorporate SlimeDogCore
 [SlimeDog/AggressiveAnimals](https://github.com/SlimeDog/AggressiveAnimals/) <br>
 [SlimeDog/BiomeRemap](https://github.com/SlimeDog/BiomeRemap/) <br>
