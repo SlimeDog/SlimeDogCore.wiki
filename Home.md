@@ -27,6 +27,7 @@ with the understanding that changes may be made in future, as we incorporate mor
 ## Resources known to incorporate SlimeDogCore
 [SlimeDog/AggressiveAnimals](https://github.com/SlimeDog/AggressiveAnimals/) <br>
 [SlimeDog/BiomeRemap](https://github.com/SlimeDog/BiomeRemap/) <br>
+[SlimeDog/EntityCount](https://github.com/SlimeDog/EntityCount/) <br>
 [SlimeDog/MobColors](https://github.com/SlimeDog/MobColors/) <br>
 [SlimeDog/NetworkInterceptor](https://github.com/SlimeDog/NetworkInterceptor/) <br>
 [SlimeDog/pHD](https://github.com/SlimeDog/pHD/) <br>
