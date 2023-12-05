@@ -23,6 +23,7 @@ with the understanding that changes may be made in future, as we incorporate mor
 - plugin reload
 - task scheduler
 - logging
+- update-checker
 
 ## Resources known to incorporate SlimeDogCore
 [SlimeDog/AggressiveAnimals](https://github.com/SlimeDog/AggressiveAnimals/) <br>
