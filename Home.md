@@ -20,11 +20,9 @@ Support for future Minecraft versions:
 ## SlimeDogCore
 Core functionality for high-quality Minecraft resources produced by [SlimeDog](https://github.com/SlimeDog) and engineered by (mostly) [mart-r](https://github.com/mart-r).
 
-⚠️ SlimeDogCore is a work-in-progress.
-You are welcome to use it under the terms of the GPL3 license,
-with the understanding that changes may be made in future, as we incorporate more common functionality.
+You are welcome to use SlimeDogCore under the terms of the GPL3 license.
 
-📜 See the [javadocs](https://blackdog.straight8.com/minecraft/SlimeDogCore/javadocs/) for the latest documentation.
+📜 See the [javadocs](https://github.com/SlimeDog/SlimeDogCore/releases) for the latest documentation.
 
 ♥️ Please give credit where due.
 
