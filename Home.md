@@ -4,15 +4,17 @@
 SlimeDog support for Minecraft plugins will reach end-of-life with releases for MC 1.21.0.
 
 What we will do:
-- Update SlimeDogCore and SlimeDog resources to support Paper and Spigot 1.20.6 and 1.21.0.
-- Archive SlimeDog Github repositories.
-- Post this notice
-  - on the `Overview` and `Documentation` pages of SlimeDog resources on SpigotMC.
-  - in the `README` for SlimeDog repositories on Github.
-  - on the `Home` page of SlimeDog wikis on Github. 
-- Remove SlimeDog resources from bStats.
-- Remove SlimeDog resources from Hangar, so that others may post resources with the same names.
-- Remove SlimeDog/AggressiveAnimals from Modrinth (no other SlimeDog resources were posted there).
+- Update SlimeDogCore and SlimeDog resources to support Paper and Spigot 1.20.6 and 1.21.0
+- Archive SlimeDog Github repositories
+- Post EOL notices
+  - `Overview` and `Documentation` pages of SlimeDog resources on SpigotMC
+  - `README` for SlimeDog repositories on Github
+  - `Home` page of SlimeDog wikis on Github.
+- Remove SlimeDog resources from bStats
+- Remove SlimeDog resources from Hangar, so that others may post resources with the same names
+
+Completed:
+- Remove AggressiveAnimals from Modrinth (no other SlimeDog resources were posted there)
 
 Support for future Minecraft versions:
 - Some SlimeDog resources &mdash; EntityCount and PluginVersions, for example &mdash; will likely work well into the future, but there are no guarantees.
