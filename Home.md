@@ -19,7 +19,7 @@ Completed:
 Support for future Minecraft versions:
 - Some SlimeDog resources &mdash; EntityCount and PluginVersions, for example &mdash; will likely work well into the future, but there are no guarantees.
 - Other SlimeDog resources &mdash; AggressiveAnimals and pHD, for example &mdash; will likely not work on future MC versions without updates.
-- All SlimeDog resources are open-source, released under GPL3 licenses.
+- SlimeDog resources are open-source, released under GPL3 licenses.
 - SlimeDog resources may be forked and updated to support future Minecraft versions, or for any other purpose permitted under GPL3 licensure.
 </td></tr></table>
 
