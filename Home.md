@@ -10,7 +10,6 @@ What we will do:
   - `Overview` and `Documentation` pages of SlimeDog resources on SpigotMC
   - `README` for SlimeDog repositories on Github
   - `Home` page of SlimeDog wikis on Github
-- Remove SlimeDog resources from bStats
 - Remove SlimeDog resources from Hangar, so that others may post resources with the same names
 
 Completed:
