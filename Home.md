@@ -1,25 +1,17 @@
 <table border=1><tr><td>
-<h2>🛑 End Of Life for SlimeDog resources</h2>
+<h2>🛑 End Of Life for SlimeDog/SlimeDogCore</h2>
 
-SlimeDog support for Minecraft plugins will reach end-of-life with releases for MC 1.21.0
+SlimeDog/SlimeDogCore has reached end-of-life as of 2024-06-26
 
-What we will do:
-- Update SlimeDogCore and SlimeDog resources to support Paper and Spigot 1.20.6 and 1.21.0
-- Archive SlimeDog Github repositories
-- Post EOL notices
-  - `Overview` and `Documentation` pages of SlimeDog resources on SpigotMC
-  - `README` for SlimeDog repositories on Github
-  - `Home` page of SlimeDog wikis on Github
-- Remove SlimeDog resources from Hangar, so that others may post resources with the same names
-
-Completed:
-- Remove AggressiveAnimals from Modrinth (no other SlimeDog resources were posted there)
+Completed tasks:
+- Updated SlimeDog/SlimeDogCore to support Paper and Spigot 1.20.6 and 1.21
+- Posted EOL notice on the `Home` page of SlimeDog/SlimeDogCore wiki on GitHub
+- Archived SlimeDog/SlimeDogCore repository on GitHub
 
 Support for future Minecraft versions:
-- Some SlimeDog resources &mdash; EntityCount and PluginVersions, for example &mdash; will likely work well into the future, but there are no guarantees
-- Other SlimeDog resources &mdash; AggressiveAnimals and pHD, for example &mdash; will likely not work on future MC versions without updates
-- SlimeDog resources are open-source, released under GPL3 a license
-- SlimeDog resources may be forked and updated to support future Minecraft versions, or for any other purpose permitted under GPL3 licensure
+- SlimeDog/SlimeDogCore will likely work well into the future, but there are no guarantees
+- SlimeDog/SlimeDogCore is open-source, released under GPL3 a license
+- SlimeDog/SlimeDogCore may be forked and updated to support future Minecraft versions, or for any other purpose permitted under the GPL3 license
 </td></tr></table>
 
 ## SlimeDogCore
