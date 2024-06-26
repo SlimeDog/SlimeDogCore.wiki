@@ -1,7 +1,7 @@
 <table border=1><tr><td>
 <h2>🛑 End Of Life for SlimeDog/SlimeDogCore</h2>
 
-SlimeDog/SlimeDogCore has reached end-of-life as of 2024-06-26
+SlimeDog/SlimeDogCore reached end-of-life on 2024-06-26
 
 Completed tasks:
 - Updated SlimeDog/SlimeDogCore to support Paper and Spigot 1.20.6 and 1.21
