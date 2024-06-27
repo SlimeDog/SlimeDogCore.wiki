@@ -10,7 +10,7 @@ Completed tasks:
 
 Support for future Minecraft versions:
 - SlimeDog/SlimeDogCore will likely work well into the future, but there are no guarantees
-- SlimeDog/SlimeDogCore is open-source, released under GPL3 a license
+- SlimeDog/SlimeDogCore is open-source, released under a GPL3 license
 - SlimeDog/SlimeDogCore may be forked and updated to support future Minecraft versions, or for any other purpose permitted under the GPL3 license
 </td></tr></table>
 
